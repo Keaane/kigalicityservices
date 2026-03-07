@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 import '../providers/auth_provider.dart';
 import '../providers/listing_provider.dart';
 import 'directory/directory_screen.dart';
+import 'map/map_screen.dart';
 import 'my_listings/my_listings_screen.dart';
 import 'placeholder_screen.dart';
 
@@ -19,7 +20,7 @@ class _MainScreenState extends State<MainScreen> {
   final List<Widget> _screens = [
     const DirectoryScreen(),
     const MyListingsScreen(),
-    const PlaceholderScreen(label: 'Map View'),
+    const MapScreen(),
     const PlaceholderScreen(label: 'Settings'),
   ];
 
