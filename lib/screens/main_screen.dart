@@ -5,7 +5,7 @@ import '../providers/listing_provider.dart';
 import 'directory/directory_screen.dart';
 import 'map/map_screen.dart';
 import 'my_listings/my_listings_screen.dart';
-import 'placeholder_screen.dart';
+import 'settings/settings_screen.dart';
 
 class MainScreen extends StatefulWidget {
   const MainScreen({super.key});
@@ -21,7 +21,7 @@ class _MainScreenState extends State<MainScreen> {
     const DirectoryScreen(),
     const MyListingsScreen(),
     const MapScreen(),
-    const PlaceholderScreen(label: 'Settings'),
+    const SettingsScreen(),
   ];
 
   @override
