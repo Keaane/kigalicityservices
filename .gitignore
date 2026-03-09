@@ -34,3 +34,9 @@ migrate_working_dir/
 build/
 coverage/
 lib/generated_plugin_registrant.dart
+
+# Firebase / secrets (do not commit)
+**/google-services.json
+**/GoogleService-Info.plist
+.env
+.env.*
